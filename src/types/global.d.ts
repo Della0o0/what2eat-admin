@@ -16,13 +16,8 @@ interface ImportMeta {
   readonly env: ImportMetaEnv
 }
 
-// element-plus
-declare module 'element-plus'
-
-// vue
-declare module 'vue' {
-  interface ComponentInternalInstance { proxy: any }
-}
+// Vue and Element Plus ship their own types. Ambient declarations here would
+// shadow those exports and turn composition APIs / form types into untyped namespaces.
 
 // nprogress
 declare module 'nprogress' {
