@@ -7,7 +7,7 @@ export default function createCompression(env: Record<string, string>) {
   if (VITE_BUILD_COMPRESS) {
     const compressList = VITE_BUILD_COMPRESS.split(',')
     if (compressList.includes('gzip')) {
-      // http://doc.ruoyi.vip/ruoyi-vue/other/faq.html#使用gzip解压缩静态文件
+      // 生产环境由静态资源服务器配置对应的压缩响应头。
       plugin.push(
         compression({
           ext: '.gz',

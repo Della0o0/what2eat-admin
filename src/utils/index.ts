@@ -1,4 +1,4 @@
-import { parseTime } from './ruoyi'
+import { parseTime } from './what2eat'
 
 /**
  * 表格时间格式化
